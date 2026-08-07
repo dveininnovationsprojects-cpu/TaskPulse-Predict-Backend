@@ -1,35 +1,40 @@
 # Python
-.venv/
-venv/
-ENV/
-env/
 __pycache__/
 *.py[cod]
 *$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+.venv/
+
+# Environment Variables
 .env
+
+# Logs
 *.log
-server.err.log
-server.out.log
 
-# Java / Maven
-HELP.md
-target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
-
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-
-### IDEs ###
-.idea/
+# IDEs & Editors
 .vscode/
-*.iws
-*.iml
-*.ipr
+.idea/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
